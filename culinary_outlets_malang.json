@@ -1,0 +1,820 @@
+[
+  {
+    "outlet_name": "Warung Ayam Kampung Bu Sari",
+    "outlet_type": "Warung",
+    "address": "Jl. Raya No. 10, Kel. Sukun, Kec. Sukun",
+    "sub_district": "Sukun",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-ayam-kampung-bu-sari",
+    "phone_whatsapp": "+628123456789",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Bebek Goreng H. Mahmud",
+    "outlet_type": "Warung",
+    "address": "Jl. Veteran No. 13, Kel. Klojen, Kec. Klojen",
+    "sub_district": "Klojen",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/bebek-goreng-h.-mahmud",
+    "phone_whatsapp": "+628123456790",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Broiler Pak Joko",
+    "outlet_type": "Depot",
+    "address": "Jl. Dieng No. 16, Kel. Lowokwaru, Kec. Lowokwaru",
+    "sub_district": "Lowokwaru",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-broiler-pak-joko",
+    "phone_whatsapp": "+628123456791",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Puyuh Goreng Mbak Rina",
+    "outlet_type": "Warung",
+    "address": "Jl. Soekarno Hatta No. 19, Kel. Blimbing, Kec. Blimbing",
+    "sub_district": "Blimbing",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/puyuh-goreng-mbak-rina",
+    "phone_whatsapp": "+628123456792",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Ayam Kampung Asli",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Ijen No. 22, Kel. Kedungkandang, Kec. Kedungkandang",
+    "sub_district": "Kedungkandang",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-ayam-kampung-asli",
+    "phone_whatsapp": "+628123456793",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Bebek Bakar Pak Hasan",
+    "outlet_type": "Warung",
+    "address": "Jl. Brawijaya No. 25, Kel. Bandulan, Kec. Sukun",
+    "sub_district": "Bandulan",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-bebek-bakar-pak-hasan",
+    "phone_whatsapp": "+628123456794",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Kampung Goreng Bu Tini",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Kawi No. 28, Kel. Oro-oro Dowo, Kec. Klojen",
+    "sub_district": "Oro-oro Dowo",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-kampung-goreng-bu-tini",
+    "phone_whatsapp": "+628123456795",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Depot Ayam Broiler Segar",
+    "outlet_type": "Depot",
+    "address": "Jl. Semeru No. 31, Kel. Dinoyo, Kec. Lowokwaru",
+    "sub_district": "Dinoyo",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/depot-ayam-broiler-segar",
+    "phone_whatsapp": "+628123456796",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Puyuh Bakar Enak",
+    "outlet_type": "Warung",
+    "address": "Jl. Arjuno No. 34, Kel. Pandanwangi, Kec. Blimbing",
+    "sub_district": "Pandanwangi",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-puyuh-bakar-enak",
+    "phone_whatsapp": "+628123456797",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Bebek Kremes Pak Bambang",
+    "outlet_type": "Restaurant",
+    "address": "Jl. Panderman No. 37, Kel. Sawojajar, Kec. Kedungkandang",
+    "sub_district": "Sawojajar",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-bebek-kremes-pak-bambang",
+    "phone_whatsapp": "+628123456798",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Kampung Bu Endang",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Gajayana No. 40, Kel. Sukun, Kec. Sukun",
+    "sub_district": "Sukun",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-kampung-bu-endang",
+    "phone_whatsapp": "+628123456799",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Ayam Broiler Murah",
+    "outlet_type": "Warung",
+    "address": "Jl. Tugu No. 43, Kel. Klojen, Kec. Klojen",
+    "sub_district": "Klojen",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-ayam-broiler-murah",
+    "phone_whatsapp": "+628123456800",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Bebek Goreng Crispy",
+    "outlet_type": "Warung",
+    "address": "Jl. Mayjen Haryono No. 46, Kel. Lowokwaru, Kec. Lowokwaru",
+    "sub_district": "Lowokwaru",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/bebek-goreng-crispy",
+    "phone_whatsapp": "+628123456801",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Puyuh Bakar Spesial",
+    "outlet_type": "Warung",
+    "address": "Jl. Ahmad Yani No. 49, Kel. Blimbing, Kec. Blimbing",
+    "sub_district": "Blimbing",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/puyuh-bakar-spesial",
+    "phone_whatsapp": "+628123456802",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Ayam Kampung Tradisional",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Sudirman No. 52, Kel. Kedungkandang, Kec. Kedungkandang",
+    "sub_district": "Kedungkandang",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-ayam-kampung-tradisional",
+    "phone_whatsapp": "+628123456803",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Bebek Sinjay",
+    "outlet_type": "Warung",
+    "address": "Jl. Thamrin No. 55, Kel. Bandulan, Kec. Sukun",
+    "sub_district": "Bandulan",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-bebek-sinjay",
+    "phone_whatsapp": "+628123456804",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Broiler Pak Agus",
+    "outlet_type": "Depot",
+    "address": "Jl. Merdeka No. 58, Kel. Oro-oro Dowo, Kec. Klojen",
+    "sub_district": "Oro-oro Dowo",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-broiler-pak-agus",
+    "phone_whatsapp": "+628123456805",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Depot Puyuh Goreng",
+    "outlet_type": "Warung",
+    "address": "Jl. Pahlawan No. 61, Kel. Dinoyo, Kec. Lowokwaru",
+    "sub_district": "Dinoyo",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/depot-puyuh-goreng",
+    "phone_whatsapp": "+628123456806",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Ayam Kampung Sederhana",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Kartini No. 64, Kel. Pandanwangi, Kec. Blimbing",
+    "sub_district": "Pandanwangi",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-ayam-kampung-sederhana",
+    "phone_whatsapp": "+628123456807",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Bebek Pak Udin",
+    "outlet_type": "Warung",
+    "address": "Jl. Dewi Sartika No. 67, Kel. Sawojajar, Kec. Kedungkandang",
+    "sub_district": "Sawojajar",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-bebek-pak-udin",
+    "phone_whatsapp": "+628123456808",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Broiler Bu Yanti",
+    "outlet_type": "Depot",
+    "address": "Jl. Raya No. 70, Kel. Sukun, Kec. Sukun",
+    "sub_district": "Sukun",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-broiler-bu-yanti",
+    "phone_whatsapp": "+628123456809",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Puyuh Goreng Pak Dedi",
+    "outlet_type": "Warung",
+    "address": "Jl. Veteran No. 73, Kel. Klojen, Kec. Klojen",
+    "sub_district": "Klojen",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/puyuh-goreng-pak-dedi",
+    "phone_whatsapp": "+628123456810",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Bebek Bakar Enak",
+    "outlet_type": "Restaurant",
+    "address": "Jl. Dieng No. 76, Kel. Lowokwaru, Kec. Lowokwaru",
+    "sub_district": "Lowokwaru",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-bebek-bakar-enak",
+    "phone_whatsapp": "+628123456811",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Ayam Kampung Lezat",
+    "outlet_type": "Warung",
+    "address": "Jl. Soekarno Hatta No. 79, Kel. Blimbing, Kec. Blimbing",
+    "sub_district": "Blimbing",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-ayam-kampung-lezat",
+    "phone_whatsapp": "+628123456812",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Depot Ayam Broiler Fresh",
+    "outlet_type": "Depot",
+    "address": "Jl. Ijen No. 82, Kel. Kedungkandang, Kec. Kedungkandang",
+    "sub_district": "Kedungkandang",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/depot-ayam-broiler-fresh",
+    "phone_whatsapp": "+628123456813",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Bebek Goreng Bu Siti",
+    "outlet_type": "Warung",
+    "address": "Jl. Brawijaya No. 85, Kel. Bandulan, Kec. Sukun",
+    "sub_district": "Bandulan",
+    "district": "Sukun",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/bebek-goreng-bu-siti",
+    "phone_whatsapp": "+628123456814",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Puyuh Bakar Mantap",
+    "outlet_type": "Warung",
+    "address": "Jl. Kawi No. 88, Kel. Oro-oro Dowo, Kec. Klojen",
+    "sub_district": "Oro-oro Dowo",
+    "district": "Klojen",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/puyuh-bakar-mantap",
+    "phone_whatsapp": "+628123456815",
+    "menu": [
+      {
+        "menu_name": "Puyuh Goreng",
+        "price": 12000
+      },
+      {
+        "menu_name": "Puyuh Bakar",
+        "price": 15000
+      },
+      {
+        "menu_name": "Puyuh Bumbu Rujak",
+        "price": 14000
+      }
+    ]
+  },
+  {
+    "outlet_name": "RM Ayam Kampung Nikmat",
+    "outlet_type": "Rumah Makan",
+    "address": "Jl. Semeru No. 91, Kel. Dinoyo, Kec. Lowokwaru",
+    "sub_district": "Dinoyo",
+    "district": "Lowokwaru",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/rm-ayam-kampung-nikmat",
+    "phone_whatsapp": "+628123456816",
+    "menu": [
+      {
+        "menu_name": "Ayam Kampung Goreng",
+        "price": 25000
+      },
+      {
+        "menu_name": "Ayam Kampung Bakar",
+        "price": 28000
+      },
+      {
+        "menu_name": "Soto Ayam Kampung",
+        "price": 15000
+      },
+      {
+        "menu_name": "Ayam Kampung Gulai",
+        "price": 30000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Warung Bebek Kremes",
+    "outlet_type": "Warung",
+    "address": "Jl. Arjuno No. 94, Kel. Pandanwangi, Kec. Blimbing",
+    "sub_district": "Pandanwangi",
+    "district": "Blimbing",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/warung-bebek-kremes",
+    "phone_whatsapp": "+628123456817",
+    "menu": [
+      {
+        "menu_name": "Bebek Goreng",
+        "price": 35000
+      },
+      {
+        "menu_name": "Bebek Bakar",
+        "price": 38000
+      },
+      {
+        "menu_name": "Soto Bebek",
+        "price": 18000
+      },
+      {
+        "menu_name": "Bebek Kremes",
+        "price": 40000
+      }
+    ]
+  },
+  {
+    "outlet_name": "Ayam Broiler Segar Pak Anto",
+    "outlet_type": "Depot",
+    "address": "Jl. Panderman No. 97, Kel. Sawojajar, Kec. Kedungkandang",
+    "sub_district": "Sawojajar",
+    "district": "Kedungkandang",
+    "city": "Malang",
+    "regency": "Malang",
+    "google_maps_link": "https://maps.google.com/place/ayam-broiler-segar-pak-anto",
+    "phone_whatsapp": "+628123456818",
+    "menu": [
+      {
+        "menu_name": "Ayam Broiler Goreng",
+        "price": 20000
+      },
+      {
+        "menu_name": "Ayam Broiler Bakar",
+        "price": 22000
+      },
+      {
+        "menu_name": "Ayam Broiler Kremes",
+        "price": 24000
+      }
+    ]
+  }
+]

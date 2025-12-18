@@ -1,0 +1,4 @@
+outlet_name,outlet_type,address,sub_district,district,city,regency,google_maps_link,phone_whatsapp,menu
+"Ayam Kampung Pak Budi",Warung,"Jl. Merdeka No.12, Kel. Kauman, Kec. Lowokwaru, Malang",Kauman,Lowokwaru,Malang,Malang,https://goo.gl/maps/xxxxx,+628123456789,"Ayam Goreng:20000;Ayam Bakar:22000"
+"Bebek Goreng H. Slamet",Restaurant,"Jl. Veteran No.45, Kel. Klojen, Kec. Klojen, Malang",Klojen,Klojen,Malang,Malang,https://goo.gl/maps/yyyyy,+628234567890,"Bebek Goreng:35000;Bebek Bakar:38000"
+"Puyuh Bakar Enak",Warung,"Jl. Dieng No.67, Kel. Sukun, Kec. Sukun, Malang",Sukun,Sukun,Malang,Malang,https://goo.gl/maps/zzzzz,+628345678901,"Puyuh Goreng:12000"
